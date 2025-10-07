@@ -38,7 +38,7 @@ export default function SignupPage() {
                   transition={{ duration: 0.5, delay: 0.1 }}
                   className="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight"
                 >
-                  <span className="bg-gradient-to-r from-primary to-accent-foreground bg-clip-text text-transparent">
+                  <span className="text-black">
                     Where Desire Finds Its Exquisite New Home
                   </span>
                 </motion.h1>
@@ -48,7 +48,7 @@ export default function SignupPage() {
                   initial={{ opacity: 0, y: 20 }}
                   animate={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.5, delay: 0.2 }}
-                  className="text-base sm:text-lg text-muted-foreground max-w-lg"
+                  className="text-base sm:text-lg text-muted-foreground max-w-none lg:max-w-lg mx-auto lg:mx-0"
                 >
                   Join the world&apos;s largest alternative lifestyle dating community.
                   Create connections, fulfill fantasies, and celebrate the lifestyle in a safe, welcoming space.
@@ -94,7 +94,7 @@ export default function SignupPage() {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="flex justify-center lg:justify-end"
+                className="flex justify-center sm:justify-center md:justify-center lg:justify-end"
               >
                 <SignupCard />
               </motion.div>
@@ -113,7 +113,7 @@ export default function SignupPage() {
               className="text-center mb-12"
             >
               <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
-                Why Join <span className="bg-gradient-to-r from-primary to-accent-foreground bg-clip-text text-transparent">Swing</span>?
+                Why Join <span className="text-black">Swing</span>?
               </h2>
               <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
                 Experience the most trusted platform for alternative lifestyle connections
@@ -127,12 +127,12 @@ export default function SignupPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.1 }}
-                className="rounded-xl border border-primary/40 bg-primary/10 p-6 shadow-sm"
+                className="rounded-xl border border-primary/40 bg-primary/10 p-6"
               >
                 <div className="text-3xl font-bold text-primary mb-2">25+</div>
                 <div className="text-sm font-semibold text-foreground mb-2">Years of Experience</div>
                 <div className="text-sm text-muted-foreground">
-                  Trusted by millions since 1999. Formerly SLS.com and Swinglifestyle.com
+                  Trusted by millions since 1999. Formerly <a href="https://sls.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary hover:text-primary/80 transition-colors">SLS.com</a> and <a href="https://swinglifestyle.com" target="_blank" rel="noopener noreferrer" className="font-semibold text-primary hover:text-primary/80 transition-colors">Swinglifestyle.com</a>
                 </div>
               </motion.div>
 
@@ -141,7 +141,7 @@ export default function SignupPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.2 }}
-                className="rounded-xl border border-accent/40 bg-accent/10 p-6 shadow-sm"
+                className="rounded-xl border border-accent/40 bg-accent/10 p-6"
               >
                 <div className="text-3xl font-bold text-accent mb-2">#1</div>
                 <div className="text-sm font-semibold text-foreground mb-2">Largest Community</div>
@@ -155,7 +155,7 @@ export default function SignupPage() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: 0.3 }}
-                className="rounded-xl border border-secondary/40 bg-secondary/10 p-6 shadow-sm"
+                className="rounded-xl border border-secondary/40 bg-secondary/10 p-6"
               >
                 <div className="text-3xl font-bold text-secondary mb-2">∞</div>
                 <div className="text-sm font-semibold text-foreground mb-2">Endless Possibilities</div>

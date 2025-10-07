@@ -21,7 +21,7 @@ const stats = [
 
 export function StatsSection() {
   return (
-    <section className="relative py-12 md:py-14 lg:py-16 xl:py-12 2xl:py-16">
+    <section className="relative py-4 sm:py-6 md:py-8 lg:py-6 xl:py-8 2xl:py-10">
       {/* Content */}
       <div className="relative mx-auto max-w-[1600px] px-6 md:px-12 lg:px-16 xl:px-20 2xl:px-24">
         {/* Grid */}
